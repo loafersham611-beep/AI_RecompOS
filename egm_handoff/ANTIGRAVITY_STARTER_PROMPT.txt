@@ -1,0 +1,9 @@
+請啟用 `elephant-goldfish`（大象-金魚模型 EGM）工作流，幫我從零重寫「每日餐單記錄 3.0」手機 App，必須同時照顧 Android 與 iPhone (iOS) 兩大平台的外觀一致性與安裝體驗。
+
+我已經把先前的完整需求、計算公式、踩坑紀錄與 78 項食材種子資料庫放在專案資料夾中，請你先完整閱讀以下兩個檔案：
+1. `EGM_CONTEXT_BRIEF.md`（完整需求、非目標、計算邏輯與 iOS/Android 踩坑紀錄）
+2. `seed_foods_78.json`（7 大分類共 78 筆預設食材資料庫）
+
+閱讀完畢後，請嚴格遵守 `elephant-goldfish` 的規範：
+- **現在請進入 Stage 1 (Brainstorm)，禁止先寫實作程式碼。**
+- 請針對「Android & iOS 雙平台架構與分發方案（例如 Flutter / React Native + Expo / Capacitor + 永久 PWA）」、「雙平台步數串接方案（HealthKit / Health Connect / 捷徑 / 感測器）」以及「本機資料儲存與備份策略」提出 2~3 個方案權衡比較表與你的推薦方案，並只問我 2~4 個最關鍵的架構決策問題，等我確認後再進入 Stage 2 撰寫自包含規格書。
